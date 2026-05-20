@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections — Bee Collection</title>
+  <meta name="description" content="Browse Bee Collection's curated fashion categories — dresses, casual wear, formal outfits, accessories, co-ord sets and more." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">🐝</span>
+        <span>
+          <span class="navbar__logo-text">Bee Collection</span>
+          <span class="navbar__logo-sub">Fashion Boutique</span>
+        </span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Shop</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav__cta">Visit Us</a>
+      <button class="hamburger" aria-label="Open menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Shop</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">What We Carry</p>
+      <h1>Our Collections</h1>
+      <p>Curated fashion pieces for every mood, every occasion, every you.</p>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES GRID ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="cards-grid">
+
+        <div class="card">
+          <div class="card__icon">👗</div>
+          <h3 class="card__title">Dresses &amp; Skirts</h3>
+          <p class="card__body">From flirty mini dresses to elegant midi skirts, our dress collection has something for every body type and every occasion. Perfect for dates, family events, or whenever you want to feel extra special.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">👚</div>
+          <h3 class="card__title">Casual &amp; Everyday Wear</h3>
+          <p class="card__body">Effortlessly chic tops, comfortable basics, and mix-and-match pieces that make getting dressed in the morning easy and fun. Style that keeps up with your everyday life.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">✨</div>
+          <h3 class="card__title">Formal &amp; Party Outfits</h3>
+          <p class="card__body">Turn every head at your next event with our curated selection of formal wear and party-ready outfits. Elegant, modern, and designed to make you shine on your special nights.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">🎀</div>
+          <h3 class="card__title">Co-ord Sets</h3>
+          <p class="card__body">Matching two-piece sets that take the guesswork out of putting together an outfit. Just grab a set, throw it on, and you're instantly polished and put-together. Available in a variety of prints and colors.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">💍</div>
+          <h3 class="card__title">Accessories</h3>
+          <p class="card__body">Complete your look with our selection of bags, jewelry, belts, and more. The right accessory can transform any outfit — find yours at Bee Collection.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">🆕</div>
+          <h3 class="card__title">New Arrivals</h3>
+          <p class="card__body">We bring in fresh pieces regularly to keep our collection up-to-date with the latest trends. Follow our Facebook page to be the first to know when new items drop in-store.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW TO SHOP ===== -->
+  <section class="section" style="background:var(--white);">
+    <div class="container">
+      <div class="text-center">
+        <p class="section-label">Easy as 1-2-3</p>
+        <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);color:var(--primary);">How to Shop With Us</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2rem;margin-top:3rem;">
+        <div style="text-align:center;padding:2rem 1.5rem;">
+          <div style="width:64px;height:64px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.6rem;">📍</div>
+          <h3 style="color:var(--primary);font-size:1.05rem;margin-bottom:0.5rem;">Visit In-Store</h3>
+          <p style="font-family:'Arial',sans-serif;font-size:0.85rem;color:var(--text-muted);line-height:1.7;">Drop by our boutique in Rizal and browse our full collection in person. Our friendly team is ready to help you find your perfect look.</p>
+        </div>
+        <div style="text-align:center;padding:2rem 1.5rem;">
+          <div style="width:64px;height:64px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.6rem;">📱</div>
+          <h3 style="color:var(--primary);font-size:1.05rem;margin-bottom:0.5rem;">Message Us on Facebook</h3>
+          <p style="font-family:'Arial',sans-serif;font-size:0.85rem;color:var(--text-muted);line-height:1.7;">Browse our latest posts on Facebook and send us a message to ask about availability, sizes, and pricing. We respond quickly!</p>
+        </div>
+        <div style="text-align:center;padding:2rem 1.5rem;">
+          <div style="width:64px;height:64px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.6rem;">💌</div>
+          <h3 style="color:var(--primary);font-size:1.05rem;margin-bottom:0.5rem;">Get in Touch</h3>
+          <p style="font-family:'Arial',sans-serif;font-size:0.85rem;color:var(--text-muted);line-height:1.7;">Have questions? Use our contact form or call us directly. We're always happy to help you find the right piece.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <div class="cta-banner">
+    <div class="container">
+      <p class="section-label" style="color:var(--accent);">Ready to Shop?</p>
+      <h2>Get Started Today</h2>
+      <p>Visit us in-store or reach out on Facebook to find your next favorite outfit.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn--primary">Find Our Store</a>
+        <a href="https://www.facebook.com/beecollections.fashion" target="_blank" rel="noopener" class="btn btn--outline" style="border-color:var(--accent);color:var(--accent);">Facebook Page</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <div class="footer__brand-name">🐝 Bee Collection</div>
+          <p class="footer__brand-desc">A curated fashion boutique in the Philippines — bringing fresh, trendy, and affordable style to every Filipina.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/beecollections.fashion" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Navigate</p>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Collections</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Follow Us</p>
+          <ul class="footer__links">
+            <li><a href="https://www.facebook.com/beecollections.fashion" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+          <p class="footer__heading" style="margin-top:1.5rem;">Location</p>
+          <p style="font-family:'Arial',sans-serif;font-size:0.82rem;opacity:0.65;line-height:1.6;">Rizal, Philippines</p>
+        </div>
+      </div>
+      <p class="footer__bottom">&copy; 2025 Bee Collection. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

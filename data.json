@@ -1,0 +1,54 @@
+{
+  "_note": "Data sourced from Google Maps redirect + Facebook page handle. Fill in fields marked UPDATE_NEEDED with real business info.",
+  "businessName": "Bee Collection",
+  "tagline": "Curated Fashion for the Modern Filipina",
+  "description": "Bee Collection is a boutique fashion store offering carefully curated clothing, accessories, and styles for the modern Filipino woman. We bring together the latest trends and timeless pieces so you can always look and feel your best.",
+  "contact": {
+    "phone": "UPDATE_NEEDED",
+    "email": "UPDATE_NEEDED",
+    "address": "UPDATE_NEEDED, Rizal, Philippines",
+    "website": "",
+    "facebook": "https://www.facebook.com/beecollections.fashion"
+  },
+  "location": {
+    "lat": 14.5635972,
+    "lng": 121.1465241,
+    "mapPlaceId": "ChIJt8tBRVnHN6MR8duu8WGjw6g"
+  },
+  "socialProof": {
+    "googleRating": "UPDATE_NEEDED",
+    "reviewCount": "UPDATE_NEEDED",
+    "facebookFollowers": "UPDATE_NEEDED"
+  },
+  "services": [
+    "Women's Clothing",
+    "Casual & Everyday Wear",
+    "Formal & Party Outfits",
+    "Accessories",
+    "Co-ord Sets",
+    "Dresses & Skirts"
+  ],
+  "reviews": [
+    {
+      "name": "UPDATE_NEEDED",
+      "rating": 5,
+      "text": "UPDATE_NEEDED — replace with real customer reviews from Google Maps or Facebook.",
+      "date": ""
+    }
+  ],
+  "photos": {
+    "profilePhoto": "UPDATE_NEEDED",
+    "coverPhoto": "UPDATE_NEEDED",
+    "gallery": []
+  },
+  "hours": {
+    "note": "UPDATE_NEEDED — add actual business hours",
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  }
+}

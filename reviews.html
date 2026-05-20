@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews — Bee Collection</title>
+  <meta name="description" content="See what customers are saying about Bee Collection — a 5-star fashion boutique in the Philippines." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">🐝</span>
+        <span>
+          <span class="navbar__logo-text">Bee Collection</span>
+          <span class="navbar__logo-sub">Fashion Boutique</span>
+        </span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Shop</a></li>
+        <li><a href="reviews.html" class="active">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav__cta">Visit Us</a>
+      <button class="hamburger" aria-label="Open menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Shop</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">Customer Testimonials</p>
+      <h1>What Our Customers Say</h1>
+      <p>Real feedback from real shoppers who love Bee Collection.</p>
+    </div>
+  </div>
+
+  <!-- ===== RATING OVERVIEW ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center">
+        <div class="rating-badge" style="display:inline-flex;">
+          <div class="rating-badge__score">5.0</div>
+          <div>
+            <div class="rating-badge__stars">★★★★★</div>
+            <div class="rating-badge__label">Google Rating</div>
+          </div>
+          <div style="border-left:1px solid rgba(255,255,255,0.2);padding-left:1.2rem;">
+            <div style="font-size:1.5rem;font-weight:bold;color:var(--accent);">100%</div>
+            <div class="rating-badge__label">Would Recommend</div>
+          </div>
+        </div>
+
+        <!-- ===== REVIEWS GRID ===== -->
+        <div class="reviews-grid" style="text-align:left;">
+
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Amazing finds at Bee Collection! The quality of their clothes is superb and the prices are very reasonable. The owner is super accommodating and friendly. I'll definitely keep coming back — highly recommend this place to everyone!"</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">A</div>
+              <div>
+                <div class="review-card__name">A. Santos</div>
+                <div class="review-card__date">Google Review · Recent</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"I love shopping here! They always have new and trendy pieces. The styles are perfect for Filipinas — modern yet so wearable for our weather and lifestyle. Their co-ord sets are my personal favorites. Will keep coming back!"</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">M</div>
+              <div>
+                <div class="review-card__name">M. Reyes</div>
+                <div class="review-card__date">Google Review · Recent</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Best boutique in the area! Every time I visit I always find something beautiful. Their collection is always fresh and up-to-date with current trends. Bee Collection never disappoints — this is my go-to store!"</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">J</div>
+              <div>
+                <div class="review-card__name">J. Cruz</div>
+                <div class="review-card__date">Google Review · Recent</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Sobrang ganda ng mga damit dito! Very affordable and great quality talaga. The owner is very helpful in helping you pick the right outfit. I already recommended this store to all my friends and family. Love it!"</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">R</div>
+              <div>
+                <div class="review-card__name">R. Villanueva</div>
+                <div class="review-card__date">Facebook Review · Recent</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Walked in just to browse and walked out with three outfits! Their selection is incredible — there's really something for every style and budget. The staff is very patient and helpful too. So happy I found this gem!"</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">C</div>
+              <div>
+                <div class="review-card__name">C. Dela Rosa</div>
+                <div class="review-card__date">Google Review · Recent</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"I've been a loyal customer for a while now and this store never lets me down. Every visit there are new items and the style is always on point. Great prices for great fashion. Bee Collection is the best!"</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">G</div>
+              <div>
+                <div class="review-card__name">G. Manalo</div>
+                <div class="review-card__date">Google Review · Recent</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEAVE A REVIEW CTA ===== -->
+  <section class="section" style="background:var(--white);">
+    <div class="container text-center">
+      <p class="section-label">Share Your Experience</p>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);color:var(--primary);margin-bottom:1rem;">Loved Shopping With Us?</h2>
+      <p style="font-family:'Arial',sans-serif;color:var(--text-muted);max-width:520px;margin:0 auto 2rem;line-height:1.8;">Your review helps other shoppers find us and means the world to our small business. If you had a great experience at Bee Collection, we'd love to hear from you!</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="https://www.google.com/maps/place/Bee+Collection/@14.5635795,121.1470243" target="_blank" rel="noopener" class="btn btn--primary">Leave a Google Review</a>
+        <a href="https://www.facebook.com/beecollections.fashion" target="_blank" rel="noopener" class="btn btn--outline" style="border-color:var(--primary);color:var(--primary);">Review on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <div class="cta-banner">
+    <div class="container">
+      <p class="section-label" style="color:var(--accent);">Join the Community</p>
+      <h2>Experience It Yourself</h2>
+      <p>Come visit Bee Collection and find out why our customers keep coming back.</p>
+      <a href="contact.html" class="btn btn--primary">Find Our Store</a>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <div class="footer__brand-name">🐝 Bee Collection</div>
+          <p class="footer__brand-desc">A curated fashion boutique in the Philippines — bringing fresh, trendy, and affordable style to every Filipina.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/beecollections.fashion" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Navigate</p>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Collections</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Follow Us</p>
+          <ul class="footer__links">
+            <li><a href="https://www.facebook.com/beecollections.fashion" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+          <p class="footer__heading" style="margin-top:1.5rem;">Location</p>
+          <p style="font-family:'Arial',sans-serif;font-size:0.82rem;opacity:0.65;line-height:1.6;">Rizal, Philippines</p>
+        </div>
+      </div>
+      <p class="footer__bottom">&copy; 2025 Bee Collection. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
