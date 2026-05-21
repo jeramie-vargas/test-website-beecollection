@@ -201,14 +201,41 @@
   </footer>
 
   <script>
+    var WEBHOOK_URL = "https://n8n-jcv-ws01.onrender.com/webhook/lead-capture";
+
     function toggleMenu() {
       document.getElementById('mobileMenu').classList.toggle('open');
     }
 
     function handleSubmit(e) {
       e.preventDefault();
-      document.getElementById('form-success').style.display = 'block';
-      e.target.reset();
+      var btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = "Sending…";
+      btn.disabled = true;
+
+      fetch(WEBHOOK_URL, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          name:    document.getElementById('name').value.trim(),
+          email:   document.getElementById('email').value.trim(),
+          phone:   document.getElementById('phone').value.trim(),
+          message: document.getElementById('message').value.trim(),
+          source:  "bee-collection-website"
+        })
+      })
+      .then(function() {
+        document.getElementById('form-success').style.display = 'block';
+        document.getElementById('form-success').textContent = '✅ Message sent! We'll get back to you within 24 hours.';
+        e.target.reset();
+        btn.textContent = "Send Message";
+        btn.disabled = false;
+      })
+      .catch(function() {
+        alert("Something went wrong — please try again.");
+        btn.textContent = "Send Message";
+        btn.disabled = false;
+      });
     }
   </script>
 </body>
