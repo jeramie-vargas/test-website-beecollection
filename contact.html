@@ -76,6 +76,7 @@
               <textarea id="message" name="message" placeholder="Ask about our collections, hours, or anything else…" required></textarea>
             </div>
             <button type="submit" class="btn btn--primary" style="width:100%;">Send Message</button>
+            <p id="form-hint" style="display:none;margin-top:0.8rem;color:#9b7a1e;font-family:'Arial',sans-serif;font-size:0.85rem;text-align:center;">⏳ Almost there — our server is waking up. This can take up to 30 seconds…</p>
             <p id="form-success" style="display:none;margin-top:1rem;color:green;font-family:'Arial',sans-serif;font-size:0.9rem;text-align:center;">✅ Message sent! We'll get back to you soon.</p>
           </form>
         </div>
@@ -209,13 +210,30 @@
 
     function handleSubmit(e) {
       e.preventDefault();
-      var btn = e.target.querySelector('button[type="submit"]');
-      btn.textContent = "Sending…";
-      btn.disabled = true;
+      var form    = e.target;
+      var btn     = form.querySelector('button[type="submit"]');
+      var success = document.getElementById('form-success');
+      var hint    = document.getElementById('form-hint');
+
+      // Reset state
+      success.style.display = 'none';
+      hint.style.display    = 'none';
+      btn.textContent       = "Sending…";
+      btn.disabled          = true;
+
+      // Show warm-up hint after 3 seconds (Render.com cold-start can take 7–60s)
+      var hintTimer = setTimeout(function() {
+        hint.style.display = 'block';
+      }, 3000);
+
+      // 60-second timeout so the button doesn't hang forever
+      var controller = new AbortController();
+      var timeoutId  = setTimeout(function() { controller.abort(); }, 60000);
 
       fetch(WEBHOOK_URL, {
-        method: "POST",
+        method:  "POST",
         headers: {"Content-Type": "application/json"},
+        signal:  controller.signal,
         body: JSON.stringify({
           name:    document.getElementById('name').value.trim(),
           email:   document.getElementById('email').value.trim(),
@@ -225,16 +243,25 @@
         })
       })
       .then(function() {
-        document.getElementById('form-success').style.display = 'block';
-        document.getElementById('form-success').textContent = '✅ Message sent! We'll get back to you within 24 hours.';
-        e.target.reset();
+        clearTimeout(hintTimer);
+        clearTimeout(timeoutId);
+        hint.style.display    = 'none';
+        success.style.display = 'block';
+        success.textContent   = '✅ Message sent! We'll get back to you within 24 hours.';
+        form.reset();
         btn.textContent = "Send Message";
-        btn.disabled = false;
+        btn.disabled    = false;
       })
-      .catch(function() {
-        alert("Something went wrong — please try again.");
+      .catch(function(err) {
+        clearTimeout(hintTimer);
+        clearTimeout(timeoutId);
+        hint.style.display = 'none';
+        var msg = err.name === 'AbortError'
+          ? "Request timed out — please try again."
+          : "Something went wrong — please try again.";
+        alert(msg);
         btn.textContent = "Send Message";
-        btn.disabled = false;
+        btn.disabled    = false;
       });
     }
   </script>
